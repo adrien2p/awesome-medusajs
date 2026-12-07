@@ -177,6 +177,9 @@ This plugin imports Prestashop categories and products into Medusa. It creates c
   
 - [Generator](https://github.com/medusajs/medusa/tree/master/packages/medusa-plugin-discount-generator) ![source](https://img.shields.io/static/v1?label=official&message=&nbsp;&color=green&style=flat-square) ![stars](https://img.shields.io/github/stars/medusajs/medusa?color=green)
 
+- [Omnibus](https://github.com/traczoskar/medusa-plugin-omnibus) ![source](https://img.shields.io/static/v1?label=community&message=&nbsp;&color=blue&style=flat-square) ![stars](https://img.shields.io/github/stars/traczoskar/medusa-plugin-omnibus)  
+EU Omnibus Directive for Medusa v2: records the price history of each variant and shows the lowest price of the 30 days before a reduction. Includes a store route, an admin price widget and a report of sales whose crossed-out price is above that reference.
+
 ### Inventory
   
 - [Brightpearl](https://github.com/medusajs/medusa/tree/master/packages/medusa-plugin-brightpearl) ![source](https://img.shields.io/static/v1?label=official&message=&nbsp;&color=green&style=flat-square) ![stars](https://img.shields.io/github/stars/medusajs/medusa?color=green)  
