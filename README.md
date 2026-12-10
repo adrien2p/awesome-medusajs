@@ -203,6 +203,7 @@ End-to-end payments, data, and financial management in one solution. Meet the fi
 - [Stripe subscriptions](https://github.com/rrums123/medusa-payment-stripe-subscription) ![source](https://img.shields.io/static/v1?label=community&message=&nbsp;&color=blue&style=flat-square) ![stars](https://img.shields.io/github/stars/rrums123/medusa-payment-stripe-subscription)
 
 - [Razorpay](https://www.npmjs.com/package/medusa-payment-razorpay) ![source](https://img.shields.io/static/v1?label=community&message=&nbsp;&color=blue&style=flat-square)  
+- [medusa-payment-oxpay](https://github.com/Oxchanger/oxpay-medusa) - Open-source Medusa v2 crypto payment provider for USDT, USDC, TON, SOL & BTC (Non-Custodial & Custodial, 0.5% flat fee).
 
 ### Fullfilment
 
