@@ -204,6 +204,9 @@ End-to-end payments, data, and financial management in one solution. Meet the fi
 
 - [Razorpay](https://www.npmjs.com/package/medusa-payment-razorpay) ![source](https://img.shields.io/static/v1?label=community&message=&nbsp;&color=blue&style=flat-square)  
 
+- [Nano (XNO)](https://github.com/dhyabi2/medusa-payment-nano) ![source](https://img.shields.io/static/v1?label=community&message=&nbsp;&color=blue&style=flat-square) ![stars](https://img.shields.io/github/stars/dhyabi2/medusa-payment-nano)
+Medusa v2 payment provider for Nano: customers pay from any Nano wallet with a `nano:` link or QR code, and the payment is authorized once the send is confirmed on the ledger. No custodian or API key; prices in any store currency are quoted in XNO.
+
 ### Fullfilment
 
 - [Manual](https://github.com/medusajs/medusa/tree/master/packages/medusa-fulfillment-manual) ![source](https://img.shields.io/static/v1?label=official&message=&nbsp;&color=green&style=flat-square) ![stars](https://img.shields.io/github/stars/medusajs/medusa?color=green)
