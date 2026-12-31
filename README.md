@@ -213,6 +213,8 @@ End-to-end payments, data, and financial management in one solution. Meet the fi
 - [Shiprocket](https://github.com/Hemann55/medusa-fulfillment-shiprocket) ![source](https://img.shields.io/static/v1?label=community&message=&nbsp;&color=blue&style=flat-square) ![stars](https://img.shields.io/github/stars/Hemann55/medusa-fulfillment-shiprocket)  
 Shiprocket is a popular eCommerce logistics and shipping service provider in India. Fulfill your Medusa orders, swaps and returns using medusa-fulfillment-shiprocket
 
+- [WareRushAI](https://warerushai.com) - European e-commerce ERP & WMS with automated parcel tracking, bulk AWB labels, uncollected-parcel alerts across 60+ EU couriers, and a unified CS inbox with AI reply suggestions.
+
 ### Notification
   
 - [Sendgrid](https://docs.medusajs.com/add-plugins/sendgrid) ![source](https://img.shields.io/static/v1?label=official&message=&nbsp;&color=green&style=flat-square) ![stars](https://img.shields.io/github/stars/medusajs/medusa?color=green)  
